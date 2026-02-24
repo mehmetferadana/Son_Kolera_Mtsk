@@ -1,0 +1,209 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="02/20/2026 14:37:12" ReportInfo.Modified="02/20/2026 16:41:20" ReportInfo.CreatorVersion="2026.1.0.0">
+  <Dictionary>
+    <MsSqlDataConnection Name="KoleraFastreportconnect" ConnectionString="rijcmlqV5n69Z/jZBbOIkct1sJuR9sEhuNUmoekWeV5E8ZbPYnKClMOhltnnQUG/Q00xmEbCOK3/P7TW6NyBu0/r7ccHbZRnAG/kIYPWes+tytZHXXeal4Sbm+y+/kXheDbr8pN0yBaFdWNkQLO1hcKHLs0PPLsjcSC9n2K9/gc9auojTXtapVV9dytlwkTzc8ISDouf9KpC5R1B47iVzypLxUdbq533HDYiddwxpjrrzfim1rPh1dxZvEPTzDDLpoYwMWV0nHu6YNRNjG4jjH0k1Vh4w==">
+      <TableDataSource Name="KURSIYER" DataType="System.Int32" Enabled="true" TableName="KURSIYER">
+        <Column Name="ID" Enabled="false" DataType="System.Int32"/>
+        <Column Name="ID_EGITIM_ARACI" Enabled="false" DataType="System.Int32"/>
+        <Column Name="ID_GRUP_KARTI" DataType="System.Int32"/>
+        <Column Name="ID_PERSONEL" Enabled="false" DataType="System.Int32"/>
+        <Column Name="ID_OZEL_KOD1" Enabled="false" DataType="System.Int32"/>
+        <Column Name="ID_OZEL_KOD2" DataType="System.Int32"/>
+        <Column Name="KAYIT_TARIHI" DataType="System.DateTime"/>
+        <Column Name="ADAY_NO" DataType="System.Int32"/>
+        <Column Name="TC_NO" DataType="System.String"/>
+        <Column Name="ADI" DataType="System.String"/>
+        <Column Name="SOYADI" DataType="System.String"/>
+        <Column Name="DOGUM_TARIHI" DataType="System.DateTime"/>
+        <Column Name="KURSIYER_DURUMU" DataType="System.Int32"/>
+        <Column Name="SERTIFIKA_SINIFI" DataType="System.String"/>
+        <Column Name="ONCE_SERT_SINIFI" DataType="System.String"/>
+        <Column Name="ONCE_SERT_VER_IL" DataType="System.String"/>
+        <Column Name="ONCE_SERT_VER_TAR" DataType="System.DateTime"/>
+        <Column Name="ONCE_SERT_BELGESAYI" DataType="System.String"/>
+        <Column Name="ONCE_MTSK_ADI" DataType="System.String"/>
+        <Column Name="ONCE_MTSK_IL" DataType="System.String"/>
+        <Column Name="ONCE_MTSK_TARIH" DataType="System.DateTime"/>
+        <Column Name="ONCE_MTSK_SERI" DataType="System.String"/>
+        <Column Name="ONCE_MTSK_SAYI" DataType="System.String"/>
+        <Column Name="ONCE_REHIN" DataType="System.String"/>
+        <Column Name="ONCE_KUL_CIHAZLAR" DataType="System.String"/>
+        <Column Name="CINSIYET" DataType="System.String"/>
+        <Column Name="MEDENI_DUR" DataType="System.String"/>
+        <Column Name="RISKLI_KURSIYER" DataType="System.Boolean" BindableControl="CheckBox"/>
+        <Column Name="EV_ADRESI" DataType="System.String"/>
+        <Column Name="EV_ILCE" DataType="System.String"/>
+        <Column Name="EV_IL" DataType="System.String"/>
+        <Column Name="E_POSTA" DataType="System.String"/>
+        <Column Name="EV_TELEFON" DataType="System.String"/>
+        <Column Name="GSM_1" DataType="System.String"/>
+        <Column Name="GSM_2" DataType="System.String"/>
+        <Column Name="IS_ADRESI" DataType="System.String"/>
+        <Column Name="IS_ILCE" DataType="System.String"/>
+        <Column Name="IS_IL" DataType="System.String"/>
+        <Column Name="IS_PK" DataType="System.String"/>
+        <Column Name="IS_TELEFON_1" DataType="System.String"/>
+        <Column Name="IS_TELEFON_2" DataType="System.String"/>
+        <Column Name="IS_FAKS" DataType="System.String"/>
+        <Column Name="IS_TELEFON_DIGER" DataType="System.String"/>
+        <Column Name="YAZISMA_ADRESI" DataType="System.String"/>
+        <Column Name="VERGI_DAIRESI" DataType="System.String"/>
+        <Column Name="VERGI_NO" DataType="System.String"/>
+        <Column Name="ACIL_DURUM_ISIM" DataType="System.String"/>
+        <Column Name="ACIL_DURUM_TELEFON" DataType="System.String"/>
+        <Column Name="REFERANS_ISIM" DataType="System.String"/>
+        <Column Name="REFERANS_TELEFON" DataType="System.String"/>
+        <Column Name="MONOKULER" DataType="System.String"/>
+        <Column Name="RESIM" DataType="System.Byte[]" BindableControl="Picture"/>
+        <Column Name="KIM_CUZ_SERI" DataType="System.String"/>
+        <Column Name="KIM_CUZ_SERI_NO" DataType="System.String"/>
+        <Column Name="KIM_ONCEKI_SOYADI" DataType="System.String"/>
+        <Column Name="KIM_BABA_ADI" DataType="System.String"/>
+        <Column Name="KIM_ANA_ADI" DataType="System.String"/>
+        <Column Name="KIM_DOGUM_YERI" DataType="System.String"/>
+        <Column Name="KIM_UYRUGU" DataType="System.String"/>
+        <Column Name="KIM_ILI" DataType="System.String"/>
+        <Column Name="KIM_ILCE" DataType="System.String"/>
+        <Column Name="KIM_MAHALLE_KOY" DataType="System.String"/>
+        <Column Name="KIM_CILT_NO" DataType="System.String"/>
+        <Column Name="KIM_AILE_SIRA_NO" DataType="System.String"/>
+        <Column Name="KIM_SIRA_NO" DataType="System.String"/>
+        <Column Name="KIM_VERILDIGI_YER" DataType="System.String"/>
+        <Column Name="KIM_VERILIS_NEDENI" DataType="System.String"/>
+        <Column Name="KIM_VERILIS_TARIHI" DataType="System.DateTime"/>
+        <Column Name="KIM_KAYIT_NO" DataType="System.String"/>
+        <Column Name="MESLEGI" DataType="System.String"/>
+        <Column Name="KAN_GRUBU" DataType="System.String"/>
+        <Column Name="MAHKUMIYET" DataType="System.String"/>
+        <Column Name="KONTENJAN" DataType="System.String"/>
+        <Column Name="TAHSILI" DataType="System.String"/>
+        <Column Name="YUZ_CEZA_TARIHI" DataType="System.DateTime"/>
+        <Column Name="YUZ_CEZA_NO" DataType="System.String"/>
+        <Column Name="YUZ_CEZA_BELGE_TARIHI" DataType="System.DateTime"/>
+        <Column Name="YUZ_CEZA_BELGE_NO" DataType="System.String"/>
+        <Column Name="K_BELGESI_BAS_TARIHI" DataType="System.DateTime"/>
+        <Column Name="K_BELGESI_BIT_TARIHI" DataType="System.DateTime"/>
+        <Column Name="TEORI_HAK" DataType="System.Int32"/>
+        <Column Name="DIREKSIYON_HAK" DataType="System.Int32"/>
+        <Column Name="TEORI_DURUM" DataType="System.String"/>
+        <Column Name="DIREKSIYON_DURUM" DataType="System.String"/>
+        <Column Name="SRT_SERI_NO" DataType="System.Int32"/>
+        <Column Name="SRT_NO" DataType="System.Int32"/>
+        <Column Name="SRT_VER_TAR" DataType="System.DateTime"/>
+        <Column Name="KURSIYER_DURUMU_DETAY" DataType="System.String"/>
+        <Column Name="SARI_NOTLAR" DataType="System.String"/>
+        <Column Name="YAS" DataType="System.String"/>
+        <Column Name="SRT_TESLIM_DURUMU" DataType="System.String"/>
+        <Column Name="MEBBIS_DURUMU" DataType="System.String"/>
+        <Column Name="E_SINAV" DataType="System.String"/>
+        <Column Name="KUTUK_DEF_DURUMU" DataType="System.Boolean" BindableControl="CheckBox"/>
+        <Column Name="ID_SINAV_TARIHI2" DataType="System.Int32"/>
+        <Column Name="DIREKSIYON_BILGISI" DataType="System.String"/>
+        <Column Name="TEORI_NOT" DataType="System.String"/>
+        <Column Name="SERT_BAS_TAR" DataType="System.DateTime"/>
+        <Column Name="SERT_BIT_TAR" DataType="System.DateTime"/>
+        <Column Name="SILME_TARIHI" DataType="System.String"/>
+        <Column Name="SILME_KULLANICI" DataType="System.String"/>
+        <Column Name="IKINCI_SERTIFIKA" DataType="System.String"/>
+        <Column Name="SOZLESME_TARIHI" DataType="System.DateTime"/>
+        <Column Name="TEORI_HAK_EKLE" DataType="System.String"/>
+        <Column Name="DIREKSIYON_HAK_EKLE" DataType="System.String"/>
+        <Column Name="NOTLAR" DataType="System.String"/>
+        <Column Name="ID_REFERANS" DataType="System.Int32"/>
+        <Column Name="MRS_IL" DataType="System.String"/>
+        <Column Name="MRS_ILCE" DataType="System.String"/>
+        <Column Name="MRS_MAHKOY" DataType="System.String"/>
+        <Column Name="MRS_CADSOK" DataType="System.String"/>
+        <Column Name="MRS_DIS" DataType="System.String"/>
+        <Column Name="MRS_IC" DataType="System.String"/>
+        <Column Name="MRS_KODU" DataType="System.String"/>
+        <Column Name="K_ZAMANI" DataType="System.String"/>
+        <Column Name="G_ZAMANI" DataType="System.String"/>
+        <Column Name="EGTIM_SAATI" DataType="System.String"/>
+        <Column Name="KALANBORC" DataType="System.String"/>
+        <Column Name="KUT_T_TAR1" DataType="System.DateTime"/>
+        <Column Name="KUT_T_TAR2" DataType="System.DateTime"/>
+        <Column Name="KUT_T_TAR3" DataType="System.DateTime"/>
+        <Column Name="KUT_T_TAR4" DataType="System.DateTime"/>
+        <Column Name="KUT_T_TAR5" DataType="System.DateTime"/>
+        <Column Name="KUT_T_TAR6" DataType="System.DateTime"/>
+        <Column Name="KUT_T_TAR7" DataType="System.DateTime"/>
+        <Column Name="KUT_T_TAR8" DataType="System.DateTime"/>
+        <Column Name="KUT_T_DRM1" DataType="System.String"/>
+        <Column Name="KUT_T_DRM2" DataType="System.String"/>
+        <Column Name="KUT_T_DRM3" DataType="System.String"/>
+        <Column Name="KUT_T_DRM4" DataType="System.String"/>
+        <Column Name="KUT_T_DRM5" DataType="System.String"/>
+        <Column Name="KUT_T_DRM6" DataType="System.String"/>
+        <Column Name="KUT_T_DRM7" DataType="System.String"/>
+        <Column Name="KUT_T_DRM8" DataType="System.String"/>
+        <Column Name="KUT_D_TAR1" DataType="System.DateTime"/>
+        <Column Name="KUT_D_TAR2" DataType="System.DateTime"/>
+        <Column Name="KUT_D_TAR3" DataType="System.DateTime"/>
+        <Column Name="KUT_D_TAR4" DataType="System.DateTime"/>
+        <Column Name="KUT_D_TAR5" DataType="System.DateTime"/>
+        <Column Name="KUT_D_TAR6" DataType="System.DateTime"/>
+        <Column Name="KUT_D_TAR7" DataType="System.DateTime"/>
+        <Column Name="KUT_D_TAR8" DataType="System.DateTime"/>
+        <Column Name="KUT_D_DRM1" DataType="System.String"/>
+        <Column Name="KUT_D_DRM2" DataType="System.String"/>
+        <Column Name="KUT_D_DRM3" DataType="System.String"/>
+        <Column Name="KUT_D_DRM4" DataType="System.String"/>
+        <Column Name="KUT_D_DRM5" DataType="System.String"/>
+        <Column Name="KUT_D_DRM6" DataType="System.String"/>
+        <Column Name="KUT_D_DRM7" DataType="System.String"/>
+        <Column Name="KUT_D_DRM8" DataType="System.String"/>
+        <Column Name="MRS_DURUMU" DataType="System.String"/>
+        <Column Name="SRT_VER_TAR_GE" DataType="System.DateTime"/>
+        <Column Name="RESIM_TUMP" DataType="System.Byte[]" BindableControl="Picture"/>
+        <Column Name="SRT_TESLIM_TARIHI" DataType="System.DateTime"/>
+        <Column Name="SRT_TESLIM_SAATI" DataType="System.String"/>
+        <Column Name="SRT_TESLIM_ALAN" DataType="System.String"/>
+        <Column Name="SRT_TESLIM_ACIKLAMA" DataType="System.String"/>
+        <Column Name="E_SINAV_KNT" DataType="System.Int32"/>
+        <Column Name="AKT" DataType="System.Int32"/>
+        <Column Name="ARSIV" DataType="System.Boolean" BindableControl="CheckBox"/>
+        <Column Name="ALINAN_DS" DataType="System.Int32"/>
+        <Column Name="E_SINAV_GECICI_TARIH" DataType="System.DateTime"/>
+        <Column Name="E_SINAV_GECICI_HARCDRM" DataType="System.String"/>
+        <Column Name="E_SINAV_GUN_DURUMU" DataType="System.String"/>
+        <Column Name="ONCE_SERT_2016_ONCESI" DataType="System.Boolean" BindableControl="CheckBox"/>
+        <Column Name="HES_KODU_DURUMU" DataType="System.String"/>
+        <Column Name="HES_KODU_TARIHI" DataType="System.DateTime"/>
+        <Column Name="HES_KODU_GRUBU" DataType="System.String"/>
+        <Column Name="SINAV_ASAMASI" DataType="System.String"/>
+        <Column Name="TOPLAM_BORC" DataType="System.Decimal"/>
+        <Column Name="TOPLAM_ODENEN" DataType="System.Decimal"/>
+        <Column Name="HES_KODU_ASILI" DataType="System.String"/>
+        <Column Name="HES_KODU_HASTALIK_DURUMU" DataType="System.String"/>
+        <Column Name="HES_KODU_SON_48" DataType="System.String"/>
+        <Column Name="KURUMSAL_TARIH" DataType="System.DateTime"/>
+        <Column Name="KURUMSAL_SAAT" DataType="System.Int32"/>
+        <Column Name="DIREKSIYON_BITIS" DataType="System.DateTime"/>
+        <Column Name="DIREKSIYON_SAAT" DataType="System.Int32"/>
+        <Column Name="NAKIT_IL" DataType="System.String"/>
+        <Column Name="NAKIT_ILCE" DataType="System.String"/>
+        <Column Name="NAKIT_KURUM_ADI" DataType="System.String"/>
+        <Column Name="YUZ_YIRMI_BES_CC" DataType="System.Boolean" BindableControl="CheckBox"/>
+        <Column Name="RESIM_WEBCAM" DataType="System.Byte[]" BindableControl="Picture"/>
+        <Column Name="SIMULATOR_NOTU" DataType="System.Int32"/>
+      </TableDataSource>
+    </MsSqlDataConnection>
+  </Dictionary>
+  <ReportPage Name="Page1" Watermark.Font="Arial, 60pt">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="132.3">
+      <TextObject Name="Kursiyer_Muracaat" Left="122.85" Top="9.45" Width="94.5" Height="18.9" Text="Müracaat Formu" Font="Arial, 10pt"/>
+      <TextObject Name="Text1" Left="85.05" Top="37.8" Width="94.5" Height="18.9" Font="Arial, 10pt"/>
+      <PictureObject Name="Picture1" Left="519.75" Top="56.7" Width="75.6" Height="75.6" DataColumn="KURSIYER.RESIM"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Top="136.3" Width="718.2" Height="28.35">
+      <TextObject Name="Text3" Left="56.7" Width="94.5" Height="18.9" Text="ADI" Font="Arial, 10pt"/>
+      <TextObject Name="Text5" Left="189" Width="94.5" Height="18.9" Text="SOYADI" Font="Arial, 10pt"/>
+      <TextObject Name="Text7" Left="321.3" Width="94.5" Height="18.9" Text="DOGUM_TARIHI" Font="Arial, 10pt"/>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="168.65" Width="718.2" Height="75.6" DataSource="KURSIYER">
+      <TextObject Name="Text8" Left="66.15" Top="28.35" Width="94.5" Height="18.9" Text="[KURSIYER.ADI]" Font="Arial, 10pt"/>
+    </DataBand>
+    <PageFooterBand Name="PageFooter1" Top="248.25" Width="718.2" Height="18.9"/>
+  </ReportPage>
+</Report>

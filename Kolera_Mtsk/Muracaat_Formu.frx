@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="02/20/2026 14:37:12" ReportInfo.Modified="02/20/2026 17:37:02" ReportInfo.CreatorVersion="2026.1.0.0">
+  <Dictionary/>
+  <ReportPage Name="Page1" RawPaperSize="9" Watermark.Font="Arial, 60pt" OutlineExpression="">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="132.3">
+      <TextObject Name="Kursiyer_Muracaat" Left="122.85" Top="9.45" Width="94.5" Height="18.9" Text="Müracaat Formu" Font="Arial, 10pt"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Top="136.3" Width="718.2" Height="85.05">
+      <TextObject Name="Text24" Left="66.15" Top="9.45" Width="94.5" Height="18.9" Text="[KURSIYER.adi]" Font="Arial, 10pt"/>
+      <TextObject Name="Text25" Left="217.35" Top="9.45" Width="94.5" Height="18.9" Text="[KURSIYER.soyadi]" Font="Arial, 10pt"/>
+      
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="225.35" Width="718.2" Height="75.6"/>
+    <PageFooterBand Name="PageFooter1" Top="304.95" Width="718.2" Height="18.9"/>
+  </ReportPage>
+</Report>
